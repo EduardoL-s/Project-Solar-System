@@ -21,7 +21,7 @@ class MissionCard extends React.Component {
   }
 }
 
-MissionCard.propType = {
+MissionCard.propTypes = {
   name: PropTypes.string,
   year: PropTypes.string,
   country: PropTypes.string,
